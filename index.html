@@ -57,7 +57,7 @@
       justify-content: center;
       position: relative;
       text-align: center;
-      padding: 4rem 2rem;
+      padding: 4rem 2rem 8rem;
       overflow: hidden;
     }
     .hero::before {
@@ -411,7 +411,10 @@
     .footer-copy { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.15em; color: var(--fog); text-transform: uppercase; }
 
     @media (max-width: 700px) {
-      .hero { padding: 4rem 1.5rem; }
+      .hero { padding: 4rem 1.5rem 7.5rem; }
+      .hero-cta-group { gap: 0.75rem; margin-top: 2.5rem; }
+      .hero-cta-group .btn { flex: 1 1 calc(50% - 0.75rem); padding: 0.9rem 1rem; text-align: center; display: flex; align-items: center; justify-content: center; }
+      .scroll-hint { bottom: 1.5rem; }
       .deliverance-inner { grid-template-columns: 1fr; gap: 2.5rem; }
       .ep-feature { grid-template-columns: 1fr; gap: 2rem; }
     }
